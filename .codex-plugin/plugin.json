@@ -1,0 +1,13 @@
+{
+  "name": "codex-workspace-skills",
+  "version": "1.0.0",
+  "description": "Portable skills for shared AI-agent workspaces: memory, handoffs, and instruction sync across Codex, Claude Code, and other coding agents.",
+  "author": "aroyburman-codes",
+  "homepage": "https://github.com/aroyburman-codes/codex-workspace-skills",
+  "license": "MIT",
+  "skills": [
+    "skills/shared-agent-memory",
+    "skills/agent-handoff",
+    "skills/instruction-sync"
+  ]
+}
